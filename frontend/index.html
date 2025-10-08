@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Music</title>
+        <script src="jsonview.js"></script>
+        <script src="endpoint-user.js"></script>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+    </body>
+    <script>
+        useEndpoint('GET', '/api/test');
+        useEndpoint('GET', '/api/test2');
+        useEndpoint('GET', '/api/unknown')
+        useEndpoint('GET', '/api/failing')
+        useEndpoint('GET', '/api/albums')
+        useEndpoint('GET', '/api/albums/21')
+        useEndpoint('GET', '/api/firstAlbum?artist=Pink%20Floyd')
+    </script>
+</html>
